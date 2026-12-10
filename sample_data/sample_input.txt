@@ -1,0 +1,8 @@
+# FICTIONAL sample cron expressions — invented schedules for a made-up
+# nightly backup job, a made-up metrics poller, and a made-up monthly
+# report. No real service, customer, or production schedule.
+30 2 * * 1-5
+*/15 * * * *
+0 9 1 * *
+@daily
+61 * * * *
